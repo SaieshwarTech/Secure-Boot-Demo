@@ -1,0 +1,13 @@
+Secure Boot + Flash Encryption Demo
+===================================
+
+   +-----------------+     +-------------------+     +------------------+
+   | Signed bootload | --> |      ESP32        | --> | Encrypted flash  |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
